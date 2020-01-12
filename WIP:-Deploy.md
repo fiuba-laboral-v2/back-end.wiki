@@ -1,6 +1,9 @@
 # PM2
 *  npm install pm2@latest -g
 * `npm install Unitech/pm2#development -g`
+## startup
+* `sudo su -c "env PATH=$PATH:/home/sebastian/.nvm/versions/node/v12.14.0/bin /home/sebastian/.nvm/versions/node/v12.14.0/lib/node_modules/pm2/bin/pm2 startup systemd -u $USER --hp $HOME"`
+* `pm2 save`
 
 # Apache
 I installed and set up apache, following this [instructions](https://www.digitalocean.com/community/tutorials/como-instalar-el-servidor-web-apache-en-ubuntu-18-04-es): 
