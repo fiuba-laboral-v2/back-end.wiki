@@ -7,7 +7,7 @@
 * `sudo systemctl start pm2-$USER`
 * `systemctl status pm2-$USER`
 # Apache
-I installed and set up apache, following this [instructions](https://www.digitalocean.com/community/tutorials/como-instalar-el-servidor-web-apache-en-ubuntu-18-04-es): 
+I installed and set up apache following this [instructions](https://www.digitalocean.com/community/tutorials/como-instalar-el-servidor-web-apache-en-ubuntu-18-04-es): 
 ## Set up
 * `sudo apt update`
 * `sudo apt install apache2`
