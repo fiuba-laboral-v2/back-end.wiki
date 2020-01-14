@@ -21,7 +21,6 @@ I installed and set up apache following this [instructions](https://www.digitalo
 * `sudo chown -R $USER:$USER /var/www/laboral-v2.fi.uba.ar/html`
 * `sudo chmod -R 755 /var/www/laboral-v2.fi.uba.ar`
 * `nano /var/www/laboral-v2.fi.uba.ar/html/index.html` -> load html here
-* `sudo nano /etc/apache2/sites-available/laboral-v2.fi.uba.ar.conf`
 * Set default settings:
   * `sudo nano /etc/apache2/sites-available/laboral-v2.fi.uba.ar.conf`
 ```
