@@ -4,7 +4,6 @@ I installed and set up apache following this [instructions](https://www.digitalo
 * `sudo apt update`
 * `sudo apt install apache2`
 * `sudo ufw allow 'Apache'`
-* `sudo ufw allow 'OpenSSH'`
 * `sudo ufw enable`
 ### Virtual Hosts
 * `sudo mkdir -p /var/www/laboral-v2.fi.uba.ar/html`
@@ -29,7 +28,7 @@ Save and close the file when finished.
 * `sudo a2ensite laboral-v2.fi.uba.ar.conf`
 * `sudo a2dissite 000-default.conf`
 * `sudo systemctl restart apache2`
-## Usefull commands:
+## Useful commands:
 * List the application profiles inside ufw by typing: `sudo ufw app list`
 * Verify web server: `sudo systemctl status apache2`
 * Returns some addresses separated by spaces: `hostname -I`
